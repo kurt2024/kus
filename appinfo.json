@@ -1,0 +1,10 @@
+{
+  "id": "com.kurt27.sohbet_l6vfomm",
+  "version": "2.0.0",
+  "vendor": "Kurt27 Studio",
+  "type": "web",
+  "main": "index.html",
+  "title": "sohbet",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png"
+}
